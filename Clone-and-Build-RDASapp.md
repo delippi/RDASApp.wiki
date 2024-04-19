@@ -19,4 +19,5 @@ where `$platform` is one of the supported options: `orion` or `hera` and `$dycor
 * -a (compile everything), 
 * -d (download JCSDA ctest data), 
 * -r (download RRFS ctest data), 
-* -t (specify the platform). 
+* -t (specify the platform),
+* -m (specify the dycore).
