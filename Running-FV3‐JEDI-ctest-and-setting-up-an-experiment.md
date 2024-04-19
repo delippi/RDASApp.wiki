@@ -1,7 +1,7 @@
 # Running FV3-JEDI ctest and setting up an experiment
 ### Currently supported platforms
 * NOAA RDHPCS Hera
-* NOAA RDHPCS Orion (needs tested; some applications won't work such as the python visualization step)
+* NOAA RDHPCS Orion (coming soon)
 
 ### Clone and build RDASApp
 Follow the instruction at:
