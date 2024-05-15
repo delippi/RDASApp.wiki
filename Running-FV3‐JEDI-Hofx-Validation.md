@@ -1,4 +1,3 @@
-# Running FV3-JEDI Hofx Validation
 Hofx validation is done to compare FV3-JEDI observation operators against the expected GSI result. We are not able to compare MPAS-JEDI against a GSI baseline, thus all validation is done in the context of FV3-JEDI only.
 
 ### Currently supported platforms
