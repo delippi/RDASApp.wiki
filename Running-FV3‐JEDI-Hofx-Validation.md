@@ -90,6 +90,8 @@ bash run_gsi_ncdiag.sh ${diag} # Edit this script. Currently assumes sfc conv ob
 ```
 where `${diag}` is the name of your diagnostic file, for example: `diag_conv_t_ges.2022052619`. This will create a GSI-IODA file in `obsout/`. The file named is like `sfc_tsen_obs_2022052619.nc4` for surface temperature obs, for example.
 
+Note: If this script fails, it could be that your obstype is not in the script located here `$RDASApp/build/lib/python3.10/pyiodaconv/gsi_ncdiag.py` this is the "installed" gsi_ncdiag.py script. If it is not, please add it to `RDASApp/sorc/iodaconv/src/gsi_ncdiag/gsi_ncdiag.py` and open a PR to https://github.com/JCSDA-internal/ioda-converters.
+
 ### Run FV3-JEDI with GSI-based IODA file
 ```
 cd ${YOUR_EXPERIMENT_DIR}/rundir-rrfs_fv3jedi_hyb_2022052619
